@@ -66,5 +66,16 @@ button {
     border: none;
 }
 
+.cont2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+
+
+
+
 
 
