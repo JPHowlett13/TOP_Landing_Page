@@ -10,7 +10,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 30px 35px;
-    margin: 0 0 50px;
+    margin: 0 ;
     color: white;
     background-color: #1f2937;
     
@@ -31,6 +31,19 @@ ul {
     display: flex;
     justify-content: center;
     text-align: center;
-    margin: 0 auto;
-    padding: 0 50px;
+    margin: 0;
+    padding: 50px 0;
+    gap: 100px;
+    color: white;
+    background-color: #1f2937;
+    
 }
+
+.title {
+    word-wrap: break-word;  
+    width: 450px;
+    margin: 0 50px 0 0;
+}
+
+
+
