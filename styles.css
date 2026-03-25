@@ -32,7 +32,7 @@ ul {
     justify-content: center;
     text-align: center;
     margin: 0;
-    padding: 50px 0;
+    padding: 20px 0 30px;
     gap: 100px;
     color: white;
     background-color: #1f2937;
@@ -45,5 +45,22 @@ ul {
     margin: 0 50px 0 0;
 }
 
+h1 {
+    font-size: 48px;
+    color: f9faf8;
+    font-weight: 900;
+}
 
+p {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+button {
+    color: white;
+    background-color: #3882f6;
+    padding: 8px 25px;
+    border-radius: 8px;
+    border: none;
+}
 
