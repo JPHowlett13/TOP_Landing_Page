@@ -1,6 +1,5 @@
 body {
     min-height: 100vh;
-    overflow: hidden;
     margin: 0;
     font-family: roboto, sans-serif;
 }   
@@ -93,10 +92,12 @@ button {
 
 .quote {
     background-color: #e5e7eb;
-    font-size: 36px;
+    font-size: 30px;
     color: #1f2937;
-    font-weight: 300;
-
+    font-weight: 100;
+    text-align: center;
+    margin: 0 auto;
+    padding: 100px 350px;
 }
 
 
