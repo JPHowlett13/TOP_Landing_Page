@@ -93,6 +93,7 @@ button {
 .quote {
     background-color: #e5e7eb;
     font-size: 30px;
+    font-style: italic;
     color: #1f2937;
     font-weight: 100;
     text-align: center;
